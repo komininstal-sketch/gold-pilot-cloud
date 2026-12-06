@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-06T00:00:23.800Z",
+  "events": [
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: EUR/USD gears up for a 1.10 test FX 16 November FX Daily: Time for a break below 1.10 in EUR/USD?](https://think.ing.com/articles/fx-daily-time-for-a-break-below-110-in-eur-usd/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1795889769506,
+      "key": "research-1sfbi15"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Don't mess with the dollar near term FX 13 November FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-dont-mess-with-the-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1795889769506,
+      "key": "research-2kposf"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: EUR/USD gears up for a 1.10 test FX 15 November FX Daily: Time for a break below 1.10 in EUR/USD?](https://think.ing.com/articles/fx-daily-time-for-a-break-below-110-in-eur-usd/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796006878362,
+      "key": "research-2ivlyk"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Don't mess with the dollar near term FX 12 November FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-dont-mess-with-the-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796006878362,
+      "key": "research-12ut2qi"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 40/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796093777329,
+      "key": "1kk6nfv"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 40 → 50/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796157115552,
+      "key": "57cytp"
+    },
+    {
+      "kind": "entry",
+      "title": "Jakość wejścia: 63 → 58/100",
+      "detail": "premia 4.75% • spread 2.61%",
+      "importance": 2,
+      "ts": 1796157115552,
+      "key": "1gyh1e6"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: World Gold Council Gold Industry & CorporateGoldhub Professional InvestorsInvest.gold Individual Investors",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796228640840,
+      "key": "research-1vteif3"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: Gold Spot price",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796228640840,
+      "key": "research-1edzd3w"
+    },
+    {
+      "kind": "research",
+      "title": "ING: FX Yesterday, 07:35 ### FX Daily: It’s still all about rates ![Image 1: FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796228640840,
+      "key": "research-1mmq64d"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: EUR/USD gears up for a 1.10 test FX 16 November FX Daily: Time for a break below 1.10 in EUR/USD?](https://think.ing.com/articles/fx-daily-time-for-a-break-below-110-in-eur-usd/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796228640840,
+      "key": "research-1ntn2r8"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 44/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796228640840,
+      "key": "abmnc7"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: Commodity complex is having a moment FX 18 November FX Daily: Commodity complex is having a moment](https://think.ing.com/articles/fx-daily-commodity-complex-is-having-a-moment/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796322130978,
+      "key": "research-1o1r5x1"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: EUR/USD gears up for a 1.10 test FX 16 November FX Daily: Time for a break below 1.10 in EUR/USD?](https://think.ing.com/articles/fx-daily-time-for-a-break-below-110-in-eur-usd/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796322130978,
+      "key": "research-1enk2r3"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 44 → 38/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796322130978,
+      "key": "16m5l2r"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Commodity complex is having a moment FX 18 November FX Daily: Commodity complex is having a moment](https://think.ing.com/articles/fx-daily-commodity-complex-is-having-a-moment/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796377624461,
+      "key": "research-1apfzdw"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 10: FX Daily: Time for a break below 1.10 in EUR/USD? FX 16 November FX Daily: Time for a break below 1.10 in EUR/USD?](https://think.ing.com/articles/fx-daily-time-for-a-break-below-110-in-eur-usd/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796377624461,
+      "key": "research-pffmwh"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 38 → 48/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796377624461,
+      "key": "52fff5"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: Don't mess with the dollar near term FX 23 November FX Daily: Uneasy calm as markets stabilise](https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796408871022,
+      "key": "research-18xjodo"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: Commodity complex is having a moment FX 18 November FX Daily: Commodity complex is having a moment](https://think.ing.com/articles/fx-daily-commodity-complex-is-having-a-moment/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796408871022,
+      "key": "research-965szf"
+    },
+    {
+      "kind": "entry",
+      "title": "Jakość wejścia: 56 → 64/100",
+      "detail": "premia 4.55% • spread 2.72%",
+      "importance": 2,
+      "ts": 1796408871022,
+      "key": "1w4xhlj"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: You asked, we answered — What is gold's optimal portfolio weight in various macro environments?",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796462028961,
+      "key": "research-1x2px4g"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: Central bank gold buying marches on in October",
+      "detail": "popyt inwestycyjny",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796462028961,
+      "key": "research-kreyel"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: Don't mess with the dollar near term FX 23 November ### FX Daily: Uneasy calm as markets stabilise](https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796515223800,
+      "key": "research-j2kd8p"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: Commodity complex is having a moment FX 18 November ### FX Daily: Commodity complex is having a moment](https://think.ing.com/articles/fx-daily-commodity-complex-is-having-a-moment/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796515223800,
+      "key": "research-7x3bju"
+    }
+  ]
+}
