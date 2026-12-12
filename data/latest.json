@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-12T17:54:24.824Z",
+  "point": {
+    "ts": 1797098072109,
+    "iso": "2026-12-12T17:54:24.824Z",
+    "warsaw": "12.12.2026, 18:54:24",
+    "market": {
+      "xauUsd": 3731.419922,
+      "usdPln": 4.1375,
+      "plnG": 496.3673362482422,
+      "comexGcUsdOz": 3743.7,
+      "eurPln": 4.4635,
+      "chfPln": 4.8004,
+      "nbpGoldPlnG": 495.35
+    },
+    "dealers": {
+      "tavex": {
+        "name": "Tavex Polska",
+        "currency": "PLN",
+        "nativeSale": 5184,
+        "nativeBuyback": 5053,
+        "salePln": 5184,
+        "buybackPln": 5053,
+        "url": "https://tavex.pl/zloto/zlota-sztabka-argor-heraeus-10-g/"
+      },
+      "stonex": {
+        "name": "StoneX Bullion",
+        "currency": "EUR",
+        "nativeSale": 3510.45,
+        "nativeBuyback": 1056.81,
+        "salePln": 15668.893574999998,
+        "buybackPln": 4717.071435,
+        "url": "https://stonexbullion.com/en/gold-bars/10g/10g-gold-bar-argor-heraeus/"
+      },
+      "degussa": null,
+      "philoro": {
+        "name": "philoro Switzerland",
+        "currency": "CHF",
+        "nativeSale": 1077.94,
+        "nativeBuyback": 1018.24,
+        "salePln": 5174.543176,
+        "buybackPln": 4887.959296,
+        "url": "https://philoro.ch/shop/goldbarren"
+      }
+    },
+    "sourceOk": {
+      "gold": true,
+      "usdPln": true,
+      "comex": true,
+      "eurPln": true,
+      "chfPln": true,
+      "nbpGold": true,
+      "tavex": true,
+      "stonex": true,
+      "degussa": false,
+      "philoro": true
+    }
+  },
+  "errors": [
+    "Degussa: Parser Degussa: brak/nieprawidłowa cena 10 g"
+  ]
+}

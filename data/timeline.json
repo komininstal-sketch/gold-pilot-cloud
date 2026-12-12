@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-12T17:56:48.031Z",
+  "events": [
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: Don't mess with the dollar near term FX 23 November FX Daily: Uneasy calm as markets stabilise](https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796408871022,
+      "key": "research-18xjodo"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: Commodity complex is having a moment FX 18 November FX Daily: Commodity complex is having a moment](https://think.ing.com/articles/fx-daily-commodity-complex-is-having-a-moment/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796408871022,
+      "key": "research-965szf"
+    },
+    {
+      "kind": "entry",
+      "title": "Jakość wejścia: 56 → 64/100",
+      "detail": "premia 4.55% • spread 2.72%",
+      "importance": 2,
+      "ts": 1796408871022,
+      "key": "1w4xhlj"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: You asked, we answered — What is gold's optimal portfolio weight in various macro environments?",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796462028961,
+      "key": "research-1x2px4g"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: Central bank gold buying marches on in October",
+      "detail": "popyt inwestycyjny",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796462028961,
+      "key": "research-kreyel"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: Don't mess with the dollar near term FX 23 November ### FX Daily: Uneasy calm as markets stabilise](https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796515223800,
+      "key": "research-j2kd8p"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: Commodity complex is having a moment FX 18 November ### FX Daily: Commodity complex is having a moment](https://think.ing.com/articles/fx-daily-commodity-complex-is-having-a-moment/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796515223800,
+      "key": "research-7x3bju"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: Dollar may be heading into overshoot territory FX 24 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796655214403,
+      "key": "research-8pezfh"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Don't mess with the dollar near term FX 23 November ### FX Daily: Uneasy calm as markets stabilise](https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796655214403,
+      "key": "research-y8bkco"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: Weekly Markets Monitor: From bits to bullion",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1796702189983,
+      "key": "research-14bq5lj"
+    },
+    {
+      "kind": "research",
+      "title": "SAXO: *   APIs Custom trading and market data access.",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.home.saxo/en-gb/insights/news-and-research/commodities",
+      "ts": 1796702189983,
+      "key": "research-19zl0id"
+    },
+    {
+      "kind": "research",
+      "title": "SAXO: *   Market insights",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.home.saxo/en-gb/insights/news-and-research/commodities",
+      "ts": 1796702189983,
+      "key": "research-1vzyd7w"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796702189983,
+      "key": "research-1c0dj4i"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: Dollar may be heading into overshoot territory FX 24 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796702189983,
+      "key": "research-1uuq313"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 58/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796702189983,
+      "key": "hjz9ys"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 58 → 50/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796742938840,
+      "key": "e2l4z8"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: It’s still all about rates FX 30 November ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796779270398,
+      "key": "research-ctg32c"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 10: FX Daily: Dollar may be heading into overshoot territory FX 23 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796779270398,
+      "key": "research-1rtagmk"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796821258940,
+      "key": "research-uruhff"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 10: FX Daily: Dollar may be heading into overshoot territory FX 24 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796821258940,
+      "key": "research-9u9rg1"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 9: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796875375776,
+      "key": "research-ovqzk0"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 11: FX Daily: Dollar may be heading into overshoot territory FX 24 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796875375776,
+      "key": "research-1o1vsgy"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 45/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796875375776,
+      "key": "1u1cqja"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 11: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796931164148,
+      "key": "research-7vme2h"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 13: FX Daily: Dollar may be heading into overshoot territory FX 24 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796931164148,
+      "key": "research-nbidv4"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 45 → 50/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796931164148,
+      "key": "1vkijzm"
+    },
+    {
+      "kind": "entry",
+      "title": "Jakość wejścia: 56 → 65/100",
+      "detail": "premia 4.18% • spread 2.48%",
+      "importance": 2,
+      "ts": 1796931164148,
+      "key": "1srofye"
+    },
+    {
+      "kind": "research",
+      "title": "ING: FX Published 2 hours ago ### FX Daily: Little reprieve from the mighty dollar ![Image 1: FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796982797465,
+      "key": "research-v1p0bb"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 12: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1796982797465,
+      "key": "research-gvprvc"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 56/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1796982797465,
+      "key": "1kjc7za"
+    },
+    {
+      "kind": "research",
+      "title": "ING: FX 11 December 2026, 07:56 ### FX Daily: Little reprieve from the mighty dollar ![Image 1: FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797044337983,
+      "key": "research-cg0h16"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 56 → 50/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1797044337983,
+      "key": "1rtbb6q"
+    }
+  ]
+}

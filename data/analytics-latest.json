@@ -1,0 +1,548 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-12T17:56:48.031Z",
+  "modules": {
+    "macro": {
+      "data": {
+        "rows": {
+          "DFII10": {
+            "id": "DFII10",
+            "date": "2026-12-10",
+            "value": 2.8
+          },
+          "DTWEXBGS": {
+            "id": "DTWEXBGS",
+            "date": "2026-12-04",
+            "value": 124.5892
+          },
+          "DGS2": {
+            "id": "DGS2",
+            "date": "2026-12-10",
+            "value": 4.78
+          },
+          "VIXCLS": {
+            "id": "VIXCLS",
+            "date": "2026-12-10",
+            "value": 26.23
+          },
+          "T10YIE": {
+            "id": "T10YIE",
+            "date": "2026-12-11",
+            "value": 2.09
+          },
+          "GEPUCURRENT": {
+            "id": "GEPUCURRENT",
+            "date": "2026-11-01",
+            "value": 308.1449357322
+          },
+          "DFEDTARU": {
+            "id": "DFEDTARU",
+            "date": "2026-12-12",
+            "value": 4.25
+          },
+          "DFEDTARL": {
+            "id": "DFEDTARL",
+            "date": "2026-12-12",
+            "value": 4
+          }
+        },
+        "scores": {
+          "realYield": 28,
+          "dollar": 50,
+          "fed2y": 50,
+          "vix": 68,
+          "inflation": 52,
+          "uncertainty": 50
+        }
+      },
+      "fetchedAt": "2026-12-12T17:54:35.879Z",
+      "error": null
+    },
+    "events": {
+      "data": {
+        "next": null,
+        "upcoming": [],
+        "riskScore": 92,
+        "blocking": false
+      },
+      "fetchedAt": "2026-12-12T17:54:35.879Z",
+      "error": null
+    },
+    "flows": {
+      "data": {
+        "cot": {
+          "reportDate": "2026-12-08",
+          "openInterest": 352525,
+          "oiChange": 2792,
+          "managedLong": 124338,
+          "managedShort": 25487,
+          "managedNet": 98851,
+          "managedNetChange": 6557
+        },
+        "etf": {
+          "flowBn": null,
+          "holdingsT": null
+        },
+        "score": 52
+      },
+      "fetchedAt": "2026-12-12T17:54:35.879Z",
+      "error": null
+    },
+    "cvol": {
+      "data": {
+        "value": 27.9444
+      },
+      "fetchedAt": "2026-12-12T17:54:35.879Z",
+      "error": null
+    },
+    "politics": {
+      "data": {
+        "goldScore": 50,
+        "usdScore": 50,
+        "usdPlnScore": 50,
+        "count": 0,
+        "items": []
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "outlook": {
+      "data": {
+        "items": [
+          {
+            "org": "WGC",
+            "focus": "gold",
+            "url": "https://www.gold.org/goldhub/research/library",
+            "title": "World Gold Council Gold Industry & CorporateGoldhub Professional InvestorsInvest.gold Individual Investors",
+            "gold": 0,
+            "usd": 0,
+            "usdpln": 0,
+            "reasons": [],
+            "weight": 0.75,
+            "key": "1m68h6y"
+          },
+          {
+            "org": "WGC",
+            "focus": "gold",
+            "url": "https://www.gold.org/goldhub/research/library",
+            "title": "Gold Spot price",
+            "gold": 0,
+            "usd": 0,
+            "usdpln": 0,
+            "reasons": [],
+            "weight": 0.75,
+            "key": "1eyo1mz"
+          },
+          {
+            "org": "ING",
+            "focus": "fx",
+            "url": "https://think.ing.com/market/fx/",
+            "title": "FX 11 December 2026, 07:56 ### FX Daily: Little reprieve from the mighty dollar ![Image 1: FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+            "gold": 0,
+            "usd": 0,
+            "usdpln": 0,
+            "reasons": [],
+            "weight": 1.2,
+            "key": "14wnasa"
+          },
+          {
+            "org": "ING",
+            "focus": "fx",
+            "url": "https://think.ing.com/market/fx/",
+            "title": "![Image 12: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+            "gold": 0,
+            "usd": 0,
+            "usdpln": 0,
+            "reasons": [],
+            "weight": 1.2,
+            "key": "1cr8znc"
+          }
+        ],
+        "families": [
+          "WGC",
+          "ING"
+        ],
+        "sourceCount": 2,
+        "goldSignal": 0,
+        "usdSignal": 0,
+        "usdPlnSignal": 0,
+        "plnGoldSignal": 0,
+        "score": 50,
+        "agreement": 55,
+        "direction": "NEUTRALNIE"
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "institutions": {
+      "data": {
+        "rows": [
+          {
+            "name": "J.P. Morgan",
+            "target": 6000,
+            "horizon": "XII 2026",
+            "stance": "BULLISH / WARUNKOWO",
+            "upside": 60.796697381196,
+            "plnG": 798.1422835661897
+          },
+          {
+            "name": "UBS CIO",
+            "target": 5000,
+            "horizon": "H1 2027",
+            "stance": "BULLISH",
+            "upside": 33.997247817663336,
+            "plnG": 665.1185696384914
+          },
+          {
+            "name": "Citi",
+            "target": 5000,
+            "horizon": "2027",
+            "stance": "NEUTRALNIE → BULLISH",
+            "upside": 33.997247817663336,
+            "plnG": 665.1185696384914
+          },
+          {
+            "name": "Goldman Sachs",
+            "target": 4900,
+            "horizon": "XII 2026",
+            "stance": "BULLISH",
+            "upside": 31.31730286131007,
+            "plnG": 651.8161982457216
+          }
+        ],
+        "avgTarget": 5225,
+        "upside": 40.02712396945818,
+        "score": 92
+      },
+      "fetchedAt": "2026-12-12T17:54:35.879Z",
+      "error": null
+    },
+    "poland": {
+      "data": {
+        "nbpUsd": 4.1325,
+        "liveUsdPln": 4.1375,
+        "nbpGold": 495.35,
+        "liveGoldPlnG": 496.3673362482422,
+        "usdDiffPct": 0.1209921355111998,
+        "fusd": null,
+        "royalMint": null,
+        "pzuGold": null
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "fed": {
+      "data": {
+        "score": 50,
+        "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+        "ranges": [],
+        "best": null,
+        "currentMid": 412.5,
+        "mode": "2Y PROXY"
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "integrity": {
+      "data": {
+        "status": "OK",
+        "comexVsSpotPct": 0.3290993309972512,
+        "nbpVsLivePct": 0.2053772581492197
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "dealerMarket": {
+      "data": {
+        "spot10": 4963.673362482422,
+        "tavexSale": 5184,
+        "tavexBuyback": 5053,
+        "premiumPct": 4.438781954971116,
+        "spreadPct": 2.5270061728395063
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "entryQuality": {
+      "data": {
+        "score": 64
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "decision": {
+      "data": {
+        "title": "CZEKAJ / OBSERWUJ",
+        "detail": "perspektywa 52/100 • wejście 64/100",
+        "outlook": 52,
+        "entry": 64
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    },
+    "globalMarkets": {
+      "data": {
+        "spotUsdOz": 3731.419922,
+        "comexUsdOz": 3743.7,
+        "comexBasisPct": 0.3290993309972512
+      },
+      "fetchedAt": "2026-12-12T17:56:48.031Z",
+      "error": null
+    }
+  },
+  "snapshot": {
+    "ts": 1797098075879,
+    "iso": "2026-12-12T17:54:35.879Z",
+    "market": {
+      "xauUsd": 3731.419922,
+      "usdPln": 4.1375,
+      "plnG": 496.3673362482422,
+      "comexGcUsdOz": 3743.7,
+      "eurPln": 4.4635,
+      "chfPln": 4.8004,
+      "nbpGoldPlnG": 495.35
+    },
+    "dealers": {
+      "tavex": 5184,
+      "stonex": 15668.893574999998,
+      "degussa": null,
+      "philoro": 5174.543176
+    },
+    "macro": {
+      "rows": {
+        "DFII10": {
+          "id": "DFII10",
+          "date": "2026-12-10",
+          "value": 2.8
+        },
+        "DTWEXBGS": {
+          "id": "DTWEXBGS",
+          "date": "2026-12-04",
+          "value": 124.5892
+        },
+        "DGS2": {
+          "id": "DGS2",
+          "date": "2026-12-10",
+          "value": 4.78
+        },
+        "VIXCLS": {
+          "id": "VIXCLS",
+          "date": "2026-12-10",
+          "value": 26.23
+        },
+        "T10YIE": {
+          "id": "T10YIE",
+          "date": "2026-12-11",
+          "value": 2.09
+        },
+        "GEPUCURRENT": {
+          "id": "GEPUCURRENT",
+          "date": "2026-11-01",
+          "value": 308.1449357322
+        },
+        "DFEDTARU": {
+          "id": "DFEDTARU",
+          "date": "2026-12-12",
+          "value": 4.25
+        },
+        "DFEDTARL": {
+          "id": "DFEDTARL",
+          "date": "2026-12-12",
+          "value": 4
+        }
+      },
+      "scores": {
+        "realYield": 28,
+        "dollar": 50,
+        "fed2y": 50,
+        "vix": 68,
+        "inflation": 52,
+        "uncertainty": 50
+      }
+    },
+    "events": {
+      "next": null,
+      "upcoming": [],
+      "riskScore": 92,
+      "blocking": false
+    },
+    "flows": {
+      "cot": {
+        "reportDate": "2026-12-08",
+        "openInterest": 352525,
+        "oiChange": 2792,
+        "managedLong": 124338,
+        "managedShort": 25487,
+        "managedNet": 98851,
+        "managedNetChange": 6557
+      },
+      "etf": {
+        "flowBn": null,
+        "holdingsT": null
+      },
+      "score": 52
+    },
+    "cvol": {
+      "cvol": 27.9444,
+      "dailyMovePct": 1.760331736593175,
+      "weeklyMovePct": 3.936221425972593,
+      "lowPlnG": 487.62962449818224,
+      "highPlnG": 505.1050479983022
+    },
+    "politics": {
+      "goldScore": 50,
+      "usdScore": 50,
+      "usdPlnScore": 50,
+      "count": 0,
+      "items": []
+    },
+    "outlook": {
+      "items": [
+        {
+          "org": "WGC",
+          "focus": "gold",
+          "url": "https://www.gold.org/goldhub/research/library",
+          "title": "World Gold Council Gold Industry & CorporateGoldhub Professional InvestorsInvest.gold Individual Investors",
+          "gold": 0,
+          "usd": 0,
+          "usdpln": 0,
+          "reasons": [],
+          "weight": 0.75,
+          "key": "1m68h6y"
+        },
+        {
+          "org": "WGC",
+          "focus": "gold",
+          "url": "https://www.gold.org/goldhub/research/library",
+          "title": "Gold Spot price",
+          "gold": 0,
+          "usd": 0,
+          "usdpln": 0,
+          "reasons": [],
+          "weight": 0.75,
+          "key": "1eyo1mz"
+        },
+        {
+          "org": "ING",
+          "focus": "fx",
+          "url": "https://think.ing.com/market/fx/",
+          "title": "FX 11 December 2026, 07:56 ### FX Daily: Little reprieve from the mighty dollar ![Image 1: FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+          "gold": 0,
+          "usd": 0,
+          "usdpln": 0,
+          "reasons": [],
+          "weight": 1.2,
+          "key": "14wnasa"
+        },
+        {
+          "org": "ING",
+          "focus": "fx",
+          "url": "https://think.ing.com/market/fx/",
+          "title": "![Image 12: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+          "gold": 0,
+          "usd": 0,
+          "usdpln": 0,
+          "reasons": [],
+          "weight": 1.2,
+          "key": "1cr8znc"
+        }
+      ],
+      "families": [
+        "WGC",
+        "ING"
+      ],
+      "sourceCount": 2,
+      "goldSignal": 0,
+      "usdSignal": 0,
+      "usdPlnSignal": 0,
+      "plnGoldSignal": 0,
+      "score": 50,
+      "agreement": 55,
+      "direction": "NEUTRALNIE"
+    },
+    "institutions": {
+      "rows": [
+        {
+          "name": "J.P. Morgan",
+          "target": 6000,
+          "horizon": "XII 2026",
+          "stance": "BULLISH / WARUNKOWO",
+          "upside": 60.796697381196,
+          "plnG": 798.1422835661897
+        },
+        {
+          "name": "UBS CIO",
+          "target": 5000,
+          "horizon": "H1 2027",
+          "stance": "BULLISH",
+          "upside": 33.997247817663336,
+          "plnG": 665.1185696384914
+        },
+        {
+          "name": "Citi",
+          "target": 5000,
+          "horizon": "2027",
+          "stance": "NEUTRALNIE → BULLISH",
+          "upside": 33.997247817663336,
+          "plnG": 665.1185696384914
+        },
+        {
+          "name": "Goldman Sachs",
+          "target": 4900,
+          "horizon": "XII 2026",
+          "stance": "BULLISH",
+          "upside": 31.31730286131007,
+          "plnG": 651.8161982457216
+        }
+      ],
+      "avgTarget": 5225,
+      "upside": 40.02712396945818,
+      "score": 92
+    },
+    "poland": {
+      "nbpUsd": 4.1325,
+      "liveUsdPln": 4.1375,
+      "nbpGold": 495.35,
+      "liveGoldPlnG": 496.3673362482422,
+      "usdDiffPct": 0.1209921355111998,
+      "fusd": null,
+      "royalMint": null,
+      "pzuGold": null
+    },
+    "publicOutlookScore": 52,
+    "fed": {
+      "score": 50,
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "ranges": [],
+      "best": null,
+      "currentMid": 412.5,
+      "mode": "2Y PROXY"
+    },
+    "integrity": {
+      "status": "OK",
+      "comexVsSpotPct": 0.3290993309972512,
+      "nbpVsLivePct": 0.2053772581492197
+    },
+    "dealerMarket": {
+      "spot10": 4963.673362482422,
+      "tavexSale": 5184,
+      "tavexBuyback": 5053,
+      "premiumPct": 4.438781954971116,
+      "spreadPct": 2.5270061728395063
+    },
+    "entryQuality": {
+      "score": 64
+    },
+    "decision": {
+      "title": "CZEKAJ / OBSERWUJ",
+      "detail": "perspektywa 52/100 • wejście 64/100",
+      "outlook": 52,
+      "entry": 64
+    },
+    "globalMarkets": {
+      "spotUsdOz": 3731.419922,
+      "comexUsdOz": 3743.7,
+      "comexBasisPct": 0.3290993309972512
+    }
+  }
+}
