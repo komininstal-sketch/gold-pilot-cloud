@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-19T21:47:36.817Z",
+  "events": [
+    {
+      "kind": "research",
+      "title": "ING: FX 11 December 2026, 07:56 ### FX Daily: Little reprieve from the mighty dollar ![Image 1: FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797044337983,
+      "key": "research-cg0h16"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 56 → 50/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1797044337983,
+      "key": "1rtbb6q"
+    },
+    {
+      "kind": "research",
+      "title": "ING: FX 11 December ### FX Daily: Little reprieve from the mighty dollar ![Image 1: FX Daily: Don't mess with the dollar near term](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797202809660,
+      "key": "research-1bm0gxu"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 13: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797244785001,
+      "key": "research-o0halv"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 16: FX Daily: Don't mess with the dollar near term FX 23 November ### FX Daily: Uneasy calm as markets stabilise](https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797244785001,
+      "key": "research-l3fgrb"
+    },
+    {
+      "kind": "research",
+      "title": "ING: FX Published 9 minutes ago Updated 3 minutes ago ### FX Daily: Relentless dollar strength ![Image 1: FX Daily: Relentless dollar strength](https://think.ing.com/articles/fx-daily-relentless-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797321550072,
+      "key": "research-gke4gs"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 16: FX Daily: Dollar may be heading into overshoot territory FX 24 November ### FX Daily: Dollar may be heading into overshoot territory](https://think.ing.com/articles/fx-daily-surprise-dollar-strength/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797321550072,
+      "key": "research-kwf6ob"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 55/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1797321550072,
+      "key": "bbq1u9"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 7: FX: Too early to bet against the dollar FX 10 December ### FX: Too early to bet against the dollar](https://think.ing.com/articles/fx-too-early-to-bet-against-the-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797392281333,
+      "key": "research-tdxzlc"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 16: FX Daily: It’s still all about rates FX 1 December ### FX Daily: It’s still all about rates](https://think.ing.com/articles/fx-daily-its-still-all-about-rates/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797392281333,
+      "key": "research-1drf1no"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: World Gold Council Gold Industry & CorporateGoldhub Professional InvestorsInvest.gold Individual Investors",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1797497806704,
+      "key": "research-1vteif3"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: Gold Spot price",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1797497806704,
+      "key": "research-1edzd3w"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 3: We’ve updated our FX forecasts FX 15 December ### We’ve updated our FX forecasts The dollar has rallied far more aggressively than we'd expected](https://think.ing.com/articles/weve-updated-our-fx-forecasts/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797537654915,
+      "key": "research-16i63ww"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 6: FX Daily: Uneasy calm as markets stabilise FX 10 December ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797537654915,
+      "key": "research-1f5on24"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 6: FX Daily: Uneasy calm as markets stabilise FX 11 December ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797550328954,
+      "key": "research-z2ybp3"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 5: We’ve updated our FX forecasts FX 15 December ### We’ve updated our FX forecasts The dollar has rallied far more aggressively than we'd expected](https://think.ing.com/articles/weve-updated-our-fx-forecasts/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797583856911,
+      "key": "research-93upye"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Little reprieve from the mighty dollar FX 11 December ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797583856911,
+      "key": "research-1dkwhoj"
+    }
+  ]
+}
