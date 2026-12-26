@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-26T14:18:02.441Z",
+  "events": [
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Little reprieve from the mighty dollar FX 10 December ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1797742761389,
+      "key": "research-sypwnc"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 50 → 44/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1797983356089,
+      "key": "abmnc7"
+    },
+    {
+      "kind": "fed",
+      "title": "Oczekiwania wobec Fed: 44 → 50/100",
+      "detail": "CME probabilities nieczytelne • proxy rentowności 2Y",
+      "importance": 3,
+      "ts": 1797997347604,
+      "key": "1hkfrb5"
+    }
+  ]
+}
