@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "generatedAt": "2027-01-02T14:28:12.032Z",
+  "ok": false,
+  "errorCount": 1,
+  "errors": [
+    "Degussa: Parser Degussa: brak/nieprawidłowa cena 10 g"
+  ],
+  "points": 32,
+  "oldest": "2026-12-25T15:55:38.724Z",
+  "newest": "2027-01-02T14:28:12.032Z"
+}

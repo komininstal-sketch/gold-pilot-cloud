@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "generatedAt": "2027-01-02T14:29:07.806Z",
+  "events": [
+    {
+      "kind": "research",
+      "title": "SAXO: *   APIs Custom trading and market data access.",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.home.saxo/en-gb/insights/news-and-research/forex",
+      "ts": 1798324829387,
+      "key": "research-19zl0id"
+    },
+    {
+      "kind": "research",
+      "title": "SAXO: *   Market insights",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.home.saxo/en-gb/insights/news-and-research/forex",
+      "ts": 1798324829387,
+      "key": "research-1vzyd7w"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 5: We’ve updated our FX forecasts FX 15 December ### We’ve updated our FX forecasts The dollar has rallied far more aggressively than we'd expected](https://think.ing.com/articles/weve-updated-our-fx-forecasts/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1798428059492,
+      "key": "research-93upye"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Little reprieve from the mighty dollar FX 11 December ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1798459161441,
+      "key": "research-1dkwhoj"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: World Gold Council Gold Industry & CorporateGoldhub Professional InvestorsInvest.gold Individual Investors",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1798576285835,
+      "key": "research-1vteif3"
+    },
+    {
+      "kind": "research",
+      "title": "WGC: Gold Spot price",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://www.gold.org/goldhub/research/library",
+      "ts": 1798576285835,
+      "key": "research-1edzd3w"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Little reprieve from the mighty dollar FX 10 December ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1798648145560,
+      "key": "research-sypwnc"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Little reprieve from the mighty dollar FX 11 December 2026 ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1798803790244,
+      "key": "research-1csyhrz"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 10: FX: Too early to bet against the dollar FX 10 December 2026 ### FX: Too early to bet against the dollar](https://think.ing.com/articles/fx-too-early-to-bet-against-the-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1798803790244,
+      "key": "research-7inleq"
+    },
+    {
+      "kind": "research",
+      "title": "ING: ![Image 8: FX Daily: Little reprieve from the mighty dollar FX 10 December 2026 ### FX Daily: Little reprieve from the mighty dollar](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)",
+      "detail": "nowa analiza źródłowa",
+      "importance": 2,
+      "url": "https://think.ing.com/market/fx/",
+      "ts": 1798850364107,
+      "key": "research-1vbi5ri"
+    }
+  ]
+}
